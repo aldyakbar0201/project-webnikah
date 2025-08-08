@@ -1,22 +1,39 @@
+'use client';
+
+import Navbar from "./components/navbar";
+import Hero from "./components/hero";
 import About from "./components/about";
 import Customers from "./components/customers";
 import Features from "./components/features";
-import Footer from "./components/footers";
-import Hero from "./components/hero";
 import Services from "./components/service";
-import Stats from "./components/stats";
-
+import Footer from "./components/footers";
 
 export default function Home() {
   return (
-    <section>
-      <Hero/>
-      <About/>
-      <Customers/>
-      <Features/>
-      <Stats/>
-      <Services/>
-      <Footer/>
-    </section>
+    <main className="scroll-smooth">
+      <Navbar />
+      
+      <section id="hero">
+        <Hero />
+      </section>
+
+      <section id="about">
+        <About />
+      </section>
+
+      <section id="customers">
+        <Customers />
+      </section>
+
+      <section id="features">
+        <Features />
+      </section>
+
+      <section id="services">
+        <Services />
+      </section>
+
+      <Footer />
+    </main>
   );
 }

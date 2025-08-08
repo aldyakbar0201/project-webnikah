@@ -1,5 +1,3 @@
-
-// components/Hero.tsx
 'use client';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -20,19 +18,21 @@ export default function Hero() {
         <p className="text-sm uppercase">Moving your wedding next level</p>
         <h1 className="text-4xl md:text-6xl font-bold leading-tight mt-4">We Code <br /> We Deliver</h1>
         <p className="mt-4 text-gray-200 max-w-2xl mx-auto">
-          "Ako bih morao proživjeti deset tisuća života, uvijek bih izabrao tebe."- sore
+          "Ako bih morao proživjeti deset tisuća života, uvijek bih izabrao tebe." - sore
         </p>
         <div className="mt-6 flex justify-center gap-4">
-          <Link href="/service" legacyBehavior>
-            <a className="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded font-semibold transition">
-              Our Services
-            </a>
-          </Link>
-          <Link href="/footers" legacyBehavior>
-            <a className="border border-white hover:bg-white hover:text-gray-900 px-6 py-3 rounded font-semibold transition">
-              Contact Us
-            </a>
-          </Link>
+          <a
+            href="#service"
+            className="border border-orange-600 hover:bg-orange-600 px-6 py-3 rounded font-semibold transition"
+          >
+            Our Services
+          </a>
+          <a
+            href="#footers"
+            className="border border-white hover:bg-white hover:text-gray-900 px-6 py-3 rounded font-semibold transition"
+          >
+            Contact Us
+          </a>
         </div>
       </div>
     </section>

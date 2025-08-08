@@ -3,11 +3,9 @@ import Image from 'next/image';
 
 export default function Services() {
   const services = [
-    { img: '/service1.jpg', title: 'Mobile Application' },
-    { img: '/service2.jpg', title: 'Coding' },
-    { img: '/service3.jpg', title: 'UX Design' },
-    { img: '/service4.jpg', title: 'UI Design' },
-    { img: '/service5.jpg', title: 'Web Application' },
+    { img: '/responsive.svg', title: 'Customize Design' },
+    { img: '/gmaps.svg', title: 'Add Gmaps Your Locations' },
+    { img: '/coment.svg', title: 'coment wish' }, 
   ];
 
   return (
@@ -15,8 +13,8 @@ export default function Services() {
       <div className="max-w-7xl mx-auto px-4">
         <p className="text-sm text-orange-500">Our services →</p>
         <h2 className="text-2xl md:text-4xl font-bold mt-2">What we do?</h2>
-        <p className="mt-4 text-gray-400 max-w-xl">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        <button className="mt-6 border border-white px-6 py-2 rounded">Portfolio</button>
+        
+        <button className="mt-6 border border-white px-6 py-2 rounded">Content</button>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-10">
           {services.map((s, i) => (
