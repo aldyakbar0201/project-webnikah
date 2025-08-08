@@ -4,8 +4,8 @@ export default function Footer() {
     <footer className="bg-gray-900 text-white py-10">
       <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
         <div>
-          <h3 className="text-2xl font-bold">Coder</h3>
-          <p className="mt-2 text-gray-400">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <h3 className="text-2xl font-bold">CawKondangin</h3>
+          <p className="mt-2 text-gray-400">mendekatkan yang jauh, memudahkan silahturahmi</p>
           <div className="mt-4 flex gap-4">
             <a href="#"><i className="fab fa-facebook"></i></a>
             <a href="#"><i className="fab fa-instagram"></i></a>
